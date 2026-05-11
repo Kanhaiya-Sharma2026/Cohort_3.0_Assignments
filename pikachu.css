@@ -1,0 +1,105 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    /* background-color: black;  */
+    display: flex;
+    /* margin: 1%; */
+}
+
+.main .left{
+    width: 60%;
+    height: 100%;
+    /* background-color: #fbc50b; */
+        background-color: #e6a205;
+
+
+}
+
+.main .left .content{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: absolute;
+    top: 7%;
+    padding: 5%;
+}
+
+.main .right{
+    width: 40%;
+    height: 100%;
+    background-color: hwb(63 71% 2%);
+}
+
+.image{
+    height: 60px;
+    position:absolute;
+    top: 0%;
+    margin: 25px;
+    mix-blend-mode: darken;
+    width: auto;
+
+
+}
+
+.ri-menu-line{
+    position: absolute;
+    right:0;
+    top: 0;
+    margin: 25px;
+    font-size: 40px;
+
+}
+
+.pikachu{
+    position: absolute;
+    height: 500px;
+    width: 450px;
+    top: 10%;
+    left: 48%;
+    border-radius: 15px;
+    /* mix-blend-mode: darken; */
+    /* mix-blend-mode: multiply; */
+    /* background: transparent; */
+}
+
+.pokeball{
+    position: absolute;
+    bottom: 0;
+    mix-blend-mode: multiply;
+    opacity: 0.4;
+}
+
+.main .left .content h1{
+    font-weight: 600;
+    font-size: 170px;
+    font-family: sans-serif;
+}
+
+.main .left .content p{
+    line-height: 1.7;
+    letter-spacing: 1px;
+}
+
+.main .left .content h5{
+    letter-spacing: 3px;
+    font-weight: 900;
+    font-size: large;
+    font-family:'Times New Roman', Times, serif
+
+.main .left .content .line{
+    width: 200px;
+    height: 10px;
+    display: inline;
+}
+
